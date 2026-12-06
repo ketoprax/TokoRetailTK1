@@ -4,7 +4,7 @@ Aplikasi berbasis konsol (*Command Line Interface*) yang dikembangkan menggunaka
 
 ---
 
-## Fitur Utama
+## Main Features
 
 ### 1. Manajemen Produk
 * **Penyimpanan Data Terstruktur:** Menyimpan informasi ID produk, nama, kategori (Makanan, Minuman, Kebersihan, Elektronik), harga, stok, dan jumlah unit terjual.
@@ -25,7 +25,7 @@ Aplikasi berbasis konsol (*Command Line Interface*) yang dikembangkan menggunaka
 
 ---
 
-## Arsitektur & Desain Berorientasi Objek (OOP)
+## Arsitektur (OOP)
 
 Proyek ini dibangun tanpa *starter template* dengan memisahkan tanggung jawab ke dalam **5 kelas utama** dan **2 kelas *custom exception***:
 
@@ -41,7 +41,7 @@ Proyek ini dibangun tanpa *starter template* dengan memisahkan tanggung jawab ke
 
 ---
 
-## Struktur Direktori Proyek
+## Dir Structure
 
 ```text
 TokoRetailTK1/
@@ -59,12 +59,12 @@ TokoRetailTK1/
 
 ---
 
-## Prasyarat & Cara Menjalankan Program
+## Prerequisites & How to Run the Program
 
-### Prasyarat
+### Prerequisites
 * **Java Development Kit (JDK)** versi 11 atau lebih baru telah terinstal dan terkonfigurasi pada `PATH`.
 
-### Langkah Kompilasi & Eksekusi
+### Compilation & Execution Steps
 1. *Clone* repositori ini ke komputer lokal Anda:
    ```bash
    git clone <url-repositori-anda>
@@ -83,7 +83,7 @@ TokoRetailTK1/
 
 ---
 
-## Skenario Pengujian (*Test Cases*)
+## Test Cases
 
 | No | Skenario Pengujian | Input Pengguna | Output yang Diharapkan | Status |
 | :-: | :--- | :--- | :--- | :-: |
