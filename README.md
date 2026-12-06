@@ -2,8 +2,6 @@
 
 Aplikasi berbasis konsol (*Command Line Interface*) yang dikembangkan menggunakan bahasa pemrograman Java untuk membantu operasional bisnis **Toko Retail (TR)** di Bandung. Sistem ini menggantikan pencatatan manual menggunakan buku kas dan *spreadsheet* menjadi sistem terkomputerisasi untuk mengelola data produk, memproses transaksi penjualan, memantau ketersediaan stok, serta menghasilkan laporan penjualan harian.
 
-> **Mata Kuliah:** COSC6047 – Introduction to Programming for Business (Tugas Kelompok 1 – Minggu 3 Sesi 4)
-
 ---
 
 ## Fitur Utama
